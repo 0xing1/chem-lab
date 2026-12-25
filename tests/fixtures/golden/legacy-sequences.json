@@ -1,0 +1,1889 @@
+{
+  "version": 1,
+  "source": "app/高中化学虚拟实验室.html",
+  "viewport": {
+    "width": 1440,
+    "height": 940
+  },
+  "fields": [
+    "stageTitle",
+    "stageDescription",
+    "stageMessage",
+    "visualA",
+    "visualB",
+    "amount",
+    "records",
+    "eventDetail"
+  ],
+  "sequences": [
+    {
+      "id": "carbonate-acid",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "carbonate"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "water"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "side",
+          "side": "b"
+        },
+        {
+          "type": "reagent",
+          "id": "hcl"
+        },
+        {
+          "type": "more"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "carbonate"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "water"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "A 杯：液面升高，固体仍可见，未观察到气泡。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。",
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "b"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "A 杯：液面升高，固体仍可见，未观察到气泡。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。",
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "hcl"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "A 杯：液面升高，固体仍可见，未观察到气泡。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。",
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。"
+          }
+        },
+        {
+          "action": {
+            "type": "more"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "A 杯：液面升高，固体仍可见，未观察到气泡。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "3 份",
+            "records": [
+              "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。",
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "B 杯：白色固体减少，液体内出现气泡。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体",
+            "amount": "3 份",
+            "records": [
+              "B 杯加入 稀盐酸 · 3 份白色固体减少，液体内出现气泡。",
+              "A 杯加入 水 · 2 份液面升高，固体仍可见，未观察到气泡。",
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "B 杯加入 稀盐酸 · 3 份碳酸钙与酸反应CaCO₃(s) + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O白色固体中的碳酸根进入反应，生成 CO₂ 和水，钙以 Ca²⁺ 留在溶液中。等量加水样本用于对照。查知识点气体按敞口容器处理，从杯中逸出。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "indicator-paper",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "indicator"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "phenol"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "ph"
+        },
+        {
+          "type": "side",
+          "side": "b"
+        },
+        {
+          "type": "reagent",
+          "id": "phenol"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "ph"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "indicator"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "phenol"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：酚酞无明显显色。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯加入 酚酞 · 1 份酚酞无明显显色。"
+          }
+        },
+        {
+          "action": {
+            "type": "ph"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：pH 试纸定性结果为「酸性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "b"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：pH 试纸定性结果为「酸性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "phenol"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：pH 试纸定性结果为「酸性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "B 杯：酚酞无明显显色。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "B 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "B 杯加入 酚酞 · 1 份酚酞无明显显色。"
+          }
+        },
+        {
+          "action": {
+            "type": "ph"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "B 杯：pH 试纸定性结果为「接近中性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体 · 试纸：接近中性",
+            "amount": "1 份",
+            "records": [
+              "B 杯使用 pH 试纸pH 试纸定性结果为「接近中性」。",
+              "B 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "B 杯使用 pH 试纸pH 试纸定性结果为「接近中性」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hydroxide-colors",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "hydroxide"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "naoh"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "side",
+          "side": "b"
+        },
+        {
+          "type": "reagent",
+          "id": "naoh"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "hydroxide"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "两杯的溶液颜色不同。加碱后观察新生成的固体。",
+            "visualA": "蓝色溶液",
+            "visualB": "淡黄色溶液",
+            "amount": "3 份",
+            "records": [
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "两杯的溶液颜色不同。加碱后观察新生成的固体。",
+            "visualA": "蓝色溶液",
+            "visualB": "淡黄色溶液",
+            "amount": "3 份",
+            "records": [
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "naoh"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "两杯的溶液颜色不同。加碱后观察新生成的固体。",
+            "visualA": "蓝色溶液",
+            "visualB": "淡黄色溶液",
+            "amount": "3 份",
+            "records": [
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "A 杯：出现蓝色沉淀。",
+            "visualA": "透明液体 · 蓝色沉淀",
+            "visualB": "淡黄色溶液",
+            "amount": "3 份",
+            "records": [
+              "A 杯加入 氢氧化钠 · 3 份出现蓝色沉淀。",
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "A 杯加入 氢氧化钠 · 3 份生成蓝色氢氧化铜Cu²⁺ + 2OH⁻ → Cu(OH)₂↓Cu²⁺ 与 OH⁻ 结合，形成难溶的 Cu(OH)₂。溶液里的蓝色与固体的蓝色要分别记录。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "b"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "A 杯：出现蓝色沉淀。",
+            "visualA": "透明液体 · 蓝色沉淀",
+            "visualB": "淡黄色溶液",
+            "amount": "3 份",
+            "records": [
+              "A 杯加入 氢氧化钠 · 3 份出现蓝色沉淀。",
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "A 杯加入 氢氧化钠 · 3 份生成蓝色氢氧化铜Cu²⁺ + 2OH⁻ → Cu(OH)₂↓Cu²⁺ 与 OH⁻ 结合，形成难溶的 Cu(OH)₂。溶液里的蓝色与固体的蓝色要分别记录。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "naoh"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "A 杯：出现蓝色沉淀。",
+            "visualA": "透明液体 · 蓝色沉淀",
+            "visualB": "淡黄色溶液",
+            "amount": "3 份",
+            "records": [
+              "A 杯加入 氢氧化钠 · 3 份出现蓝色沉淀。",
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "A 杯加入 氢氧化钠 · 3 份生成蓝色氢氧化铜Cu²⁺ + 2OH⁻ → Cu(OH)₂↓Cu²⁺ 与 OH⁻ 结合，形成难溶的 Cu(OH)₂。溶液里的蓝色与固体的蓝色要分别记录。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "同一种碱，两种颜色",
+            "stageDescription": "A 杯含硫酸铜，B 杯含氯化铁。尝试加入氢氧化钠，并比较生成的固体。",
+            "stageMessage": "B 杯：出现红褐色沉淀。",
+            "visualA": "透明液体 · 蓝色沉淀",
+            "visualB": "透明液体 · 红褐色沉淀",
+            "amount": "3 份",
+            "records": [
+              "B 杯加入 氢氧化钠 · 3 份出现红褐色沉淀。",
+              "A 杯加入 氢氧化钠 · 3 份出现蓝色沉淀。",
+              "两杯的溶液颜色不同。加碱后观察新生成的固体。"
+            ],
+            "eventDetail": "B 杯加入 氢氧化钠 · 3 份生成红褐色氢氧化铁Fe³⁺ + 3OH⁻ → Fe(OH)₃↓Fe³⁺ 与 OH⁻ 反应，生成难溶的 Fe(OH)₃。查知识点"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metal-displacement",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "metal"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "iron"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "side",
+          "side": "b"
+        },
+        {
+          "type": "reagent",
+          "id": "iron"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "metal"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。",
+            "visualA": "蓝色溶液",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。",
+            "visualA": "蓝色溶液",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "iron"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。",
+            "visualA": "蓝色溶液",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "A 杯：铁表面出现红色铜，溶液中的蓝色减弱。",
+            "visualA": "浅绿色溶液 · 红色铜",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 铁 · 1 份铁表面出现红色铜，溶液中的蓝色减弱。",
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "A 杯加入 铁 · 1 份铁与铜离子的置换Fe(s) + Cu²⁺ → Fe²⁺ + Cu(s)Fe 失电子变成 Fe²⁺，Cu²⁺ 得到电子成为 Cu。电子转移和元素守恒可以同时从方程式核对。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "b"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "A 杯：铁表面出现红色铜，溶液中的蓝色减弱。",
+            "visualA": "浅绿色溶液 · 红色铜",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 铁 · 1 份铁表面出现红色铜，溶液中的蓝色减弱。",
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "A 杯加入 铁 · 1 份铁与铜离子的置换Fe(s) + Cu²⁺ → Fe²⁺ + Cu(s)Fe 失电子变成 Fe²⁺，Cu²⁺ 得到电子成为 Cu。电子转移和元素守恒可以同时从方程式核对。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "iron"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "A 杯：铁表面出现红色铜，溶液中的蓝色减弱。",
+            "visualA": "浅绿色溶液 · 红色铜",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 铁 · 1 份铁表面出现红色铜，溶液中的蓝色减弱。",
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "A 杯加入 铁 · 1 份铁与铜离子的置换Fe(s) + Cu²⁺ → Fe²⁺ + Cu(s)Fe 失电子变成 Fe²⁺，Cu²⁺ 得到电子成为 Cu。电子转移和元素守恒可以同时从方程式核对。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "铁表面为什么变红？",
+            "stageDescription": "A 杯是硫酸铜溶液，B 杯是水。分别放入相同的铁，比较固体和溶液。",
+            "stageMessage": "B 杯：加入后可见透明液体 · 铁。",
+            "visualA": "浅绿色溶液 · 红色铜",
+            "visualB": "透明液体 · 铁",
+            "amount": "1 份",
+            "records": [
+              "B 杯加入 铁 · 1 份加入后可见透明液体 · 铁。",
+              "A 杯加入 铁 · 1 份铁表面出现红色铜，溶液中的蓝色减弱。",
+              "先把铁加入 A 杯，等颜色变化完成，再用 B 杯做对照。"
+            ],
+            "eventDetail": "B 杯加入 铁 · 1 份加入后可见透明液体 · 铁。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-unknown",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "free"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "cupric"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "reagent",
+          "id": "carbonate"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "free"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "cupric"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见蓝色溶液。",
+            "visualA": "蓝色溶液",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 硫酸铜 · 1 份加入后可见蓝色溶液。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 硫酸铜 · 1 份加入后可见蓝色溶液。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "carbonate"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见蓝色溶液。",
+            "visualA": "蓝色溶液",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 硫酸铜 · 1 份加入后可见蓝色溶液。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 硫酸铜 · 1 份加入后可见蓝色溶液。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：这个混合体系暂未纳入模型，实际现象待验证。",
+            "visualA": "蓝色溶液",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 碳酸钠 · 1 份这个混合体系暂未纳入模型，实际现象待验证。",
+              "A 杯加入 硫酸铜 · 1 份加入后可见蓝色溶液。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 碳酸钠 · 1 份这个混合体系暂未纳入模型，实际现象待验证。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-carbonate-precipitate",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "free"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "calcium"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "reagent",
+          "id": "carbonate"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "reagent",
+          "id": "hcl"
+        },
+        {
+          "type": "more"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "free"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "calcium"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 氯化钙 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 氯化钙 · 1 份加入后可见透明液体。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "carbonate"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 氯化钙 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 氯化钙 · 1 份加入后可见透明液体。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：液体变浑浊，白色固体逐渐沉积。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 碳酸钠 · 1 份液体变浑浊，白色固体逐渐沉积。",
+              "A 杯加入 氯化钙 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 碳酸钠 · 1 份生成碳酸钙沉淀Ca²⁺ + CO₃²⁻ → CaCO₃↓Ca²⁺ 和 CO₃²⁻ 形成难溶固体。Na⁺ 和 Cl⁻ 仍处于溶液中。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "hcl"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：液体变浑浊，白色固体逐渐沉积。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 碳酸钠 · 1 份液体变浑浊，白色固体逐渐沉积。",
+              "A 杯加入 氯化钙 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 碳酸钠 · 1 份生成碳酸钙沉淀Ca²⁺ + CO₃²⁻ → CaCO₃↓Ca²⁺ 和 CO₃²⁻ 形成难溶固体。Na⁺ 和 Cl⁻ 仍处于溶液中。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "more"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：液体变浑浊，白色固体逐渐沉积。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "空杯",
+            "amount": "2 份",
+            "records": [
+              "A 杯加入 碳酸钠 · 1 份液体变浑浊，白色固体逐渐沉积。",
+              "A 杯加入 氯化钙 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 碳酸钠 · 1 份生成碳酸钙沉淀Ca²⁺ + CO₃²⁻ → CaCO₃↓Ca²⁺ 和 CO₃²⁻ 形成难溶固体。Na⁺ 和 Cl⁻ 仍处于溶液中。查知识点"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：白色固体减少，液体内出现气泡。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "2 份",
+            "records": [
+              "A 杯加入 稀盐酸 · 2 份白色固体减少，液体内出现气泡。",
+              "A 杯加入 碳酸钠 · 1 份液体变浑浊，白色固体逐渐沉积。",
+              "A 杯加入 氯化钙 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 稀盐酸 · 2 份碳酸钙与酸反应CaCO₃(s) + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O白色固体中的碳酸根进入反应，生成 CO₂ 和水，钙以 Ca²⁺ 留在溶液中。等量加水样本用于对照。查知识点气体按敞口容器处理，从杯中逸出。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "indicator-challenge",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "indicator"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "phenol"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "ph"
+        },
+        {
+          "type": "side",
+          "side": "b"
+        },
+        {
+          "type": "reagent",
+          "id": "phenol"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "ph"
+        },
+        {
+          "type": "choice",
+          "index": 1
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "indicator"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "phenol"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：酚酞无明显显色。",
+            "visualA": "透明液体",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯加入 酚酞 · 1 份酚酞无明显显色。"
+          }
+        },
+        {
+          "action": {
+            "type": "ph"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：pH 试纸定性结果为「酸性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "b"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：pH 试纸定性结果为「酸性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "phenol"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "A 杯：pH 试纸定性结果为「酸性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "B 杯：酚酞无明显显色。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体",
+            "amount": "1 份",
+            "records": [
+              "B 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "B 杯加入 酚酞 · 1 份酚酞无明显显色。"
+          }
+        },
+        {
+          "action": {
+            "type": "ph"
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "B 杯：pH 试纸定性结果为「接近中性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体 · 试纸：接近中性",
+            "amount": "1 份",
+            "records": [
+              "B 杯使用 pH 试纸pH 试纸定性结果为「接近中性」。",
+              "B 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "B 杯使用 pH 试纸pH 试纸定性结果为「接近中性」。"
+          }
+        },
+        {
+          "action": {
+            "type": "choice",
+            "index": 1
+          },
+          "snapshot": {
+            "stageTitle": "两杯都无色，哪杯接近中性？",
+            "stageDescription": "给两杯分别加酚酞，再用 pH 试纸取证。样本来自同一组强酸强碱情境。",
+            "stageMessage": "B 杯：pH 试纸定性结果为「接近中性」。",
+            "visualA": "透明液体 · 试纸：酸性",
+            "visualB": "透明液体 · 试纸：接近中性",
+            "amount": "1 份",
+            "records": [
+              "B 杯使用 pH 试纸pH 试纸定性结果为「接近中性」。",
+              "B 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "A 杯使用 pH 试纸pH 试纸定性结果为「酸性」。",
+              "A 杯加入 酚酞 · 1 份酚酞无明显显色。",
+              "两杯外观相近。给每杯加一份酚酞，然后分别用 pH 试纸。"
+            ],
+            "eventDetail": "B 杯使用 pH 试纸pH 试纸定性结果为「接近中性」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-salt-reference",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "free"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "water"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "reagent",
+          "id": "salt"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "free"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "water"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 水 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 水 · 1 份加入后可见透明液体。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "salt"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 水 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 水 · 1 份加入后可见透明液体。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 氯化钠 · 1 份加入后可见透明液体。",
+              "A 杯加入 水 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 氯化钠 · 1 份加入后可见透明液体。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-iron-acid",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "free"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "iron"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "reagent",
+          "id": "hcl"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "free"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "iron"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见铁。",
+            "visualA": "铁",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 铁 · 1 份加入后可见铁。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 铁 · 1 份加入后可见铁。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "hcl"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见铁。",
+            "visualA": "铁",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 铁 · 1 份加入后可见铁。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 铁 · 1 份加入后可见铁。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：这个混合体系暂未纳入模型，实际现象待验证。",
+            "visualA": "透明液体 · 铁",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 稀盐酸 · 1 份这个混合体系暂未纳入模型，实际现象待验证。",
+              "A 杯加入 铁 · 1 份加入后可见铁。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 稀盐酸 · 1 份这个混合体系暂未纳入模型，实际现象待验证。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-bicarbonate-acid",
+      "actions": [
+        {
+          "type": "scenario",
+          "id": "free"
+        },
+        {
+          "type": "side",
+          "side": "a"
+        },
+        {
+          "type": "reagent",
+          "id": "bicarbonate"
+        },
+        {
+          "type": "add"
+        },
+        {
+          "type": "reagent",
+          "id": "hcl"
+        },
+        {
+          "type": "add"
+        }
+      ],
+      "snapshots": [
+        {
+          "action": null,
+          "snapshot": {
+            "stageTitle": "白色固体为什么少了？",
+            "stageDescription": "两杯起点相同。给 A 杯加水，给 B 杯加等量稀盐酸，再比较。",
+            "stageMessage": "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。",
+            "visualA": "透明液体 · 白色固体",
+            "visualB": "透明液体 · 白色固体",
+            "amount": "2 份",
+            "records": [
+              "两杯均已放入等量的碳酸钙和水。先选择要操作的杯子。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "scenario",
+            "id": "free"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "side",
+            "side": "a"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "bicarbonate"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。",
+            "visualA": "空杯",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "加入试剂后，结果会出现在这里。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 碳酸氢钠 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 碳酸氢钠 · 1 份加入后可见透明液体。"
+          }
+        },
+        {
+          "action": {
+            "type": "reagent",
+            "id": "hcl"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：加入后可见透明液体。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 碳酸氢钠 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 碳酸氢钠 · 1 份加入后可见透明液体。"
+          }
+        },
+        {
+          "action": {
+            "type": "add"
+          },
+          "snapshot": {
+            "stageTitle": "从空杯开始",
+            "stageDescription": "自由选择试剂、用量和先后顺序。选择两个相同的起点可以做对照。",
+            "stageMessage": "A 杯：溶液中冒出气泡。",
+            "visualA": "透明液体",
+            "visualB": "空杯",
+            "amount": "1 份",
+            "records": [
+              "A 杯加入 稀盐酸 · 1 份溶液中冒出气泡。",
+              "A 杯加入 碳酸氢钠 · 1 份加入后可见透明液体。",
+              "从试剂柜任选试剂。也可以把试剂拖到 A 杯或 B 杯。"
+            ],
+            "eventDetail": "A 杯加入 稀盐酸 · 1 份碳酸氢根与酸反应HCO₃⁻ + H⁺ → CO₂↑ + H₂O规则给出的产物是 CO₂ 和水。只看见气泡，实验上还需要别的证据才能判断气体种类。查知识点气体按敞口容器处理，从杯中逸出。"
+          }
+        }
+      ]
+    }
+  ]
+}
