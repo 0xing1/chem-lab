@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Local artifacts & OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+_shot-*.html
+outputs/

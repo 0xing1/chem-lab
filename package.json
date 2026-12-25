@@ -1,0 +1,47 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "bootstrap": "5.3.8",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:data": "tsx scripts/check-data.ts",
+    "audit:curriculum": "tsx scripts/audit-curriculum.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test tests/e2e/open-lab.spec.ts --workers=1 --timeout=90000",
+    "test:e2e:experiments": "playwright test tests/e2e/experiments.spec.ts tests/e2e/viewport.spec.ts --project=chrome-1440 --workers=1 --timeout=90000",
+    "test:e2e:drag": "playwright test tests/e2e/drag.spec.ts --project=chrome-1440 --workers=1",
+    "typecheck": "tsc --noEmit",
+    "inspect:models": "node scripts/inspect-models.mjs",
+    "verify": "npm run check:data && npm test && npm run typecheck && npm run build"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "name": "chem-lab",
+  "version": "0.1.0",
+  "private": true
+}
