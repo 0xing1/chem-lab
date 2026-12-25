@@ -1,0 +1,578 @@
+[
+  {
+    "id": "eq-ion-hcl",
+    "group": "必修第一册 · 物质及其变化",
+    "equation": "HCl → H⁺ + Cl⁻",
+    "meaning": "强酸在水中的电离"
+  },
+  {
+    "id": "eq-ion-naoh",
+    "group": "必修第一册 · 物质及其变化",
+    "equation": "NaOH → Na⁺ + OH⁻",
+    "meaning": "强碱在水中的电离"
+  },
+  {
+    "id": "eq-neutral",
+    "group": "必修第一册 · 物质及其变化",
+    "equation": "H⁺ + OH⁻ → H₂O",
+    "meaning": "酸碱中和"
+  },
+  {
+    "id": "eq-agcl",
+    "group": "必修第一册 · 物质及其变化",
+    "equation": "Ag⁺ + Cl⁻ → AgCl↓",
+    "meaning": "氯离子检验"
+  },
+  {
+    "id": "eq-baso4",
+    "group": "必修第一册 · 物质及其变化",
+    "equation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓",
+    "meaning": "硫酸根检验"
+  },
+  {
+    "id": "eq-redox-fe-cu",
+    "group": "必修第一册 · 物质及其变化",
+    "equation": "Fe + Cu²⁺ → Fe²⁺ + Cu",
+    "meaning": "铁置换铜"
+  },
+  {
+    "id": "eq-na-water",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "2Na + 2H₂O → 2NaOH + H₂↑",
+    "meaning": "钠与水"
+  },
+  {
+    "id": "eq-na2o2-water",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "2Na₂O₂ + 2H₂O → 4NaOH + O₂↑",
+    "meaning": "过氧化钠与水"
+  },
+  {
+    "id": "eq-na2o2-co2",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂",
+    "meaning": "过氧化钠与二氧化碳"
+  },
+  {
+    "id": "eq-na2co3-hcl",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "CO₃²⁻ + 2H⁺ → CO₂↑ + H₂O",
+    "meaning": "碳酸根与酸"
+  },
+  {
+    "id": "eq-nahco3-heat",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "2NaHCO₃ →(加热) Na₂CO₃ + CO₂↑ + H₂O",
+    "meaning": "碳酸氢钠受热"
+  },
+  {
+    "id": "eq-cl2-water",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "Cl₂ + H₂O ⇌ HCl + HClO",
+    "meaning": "氯气与水"
+  },
+  {
+    "id": "eq-cl2-naoh",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+    "meaning": "氯气与冷碱"
+  },
+  {
+    "id": "eq-cl2-hot-naoh",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O",
+    "meaning": "氯气与热碱"
+  },
+  {
+    "id": "eq-fe-hcl",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Fe + 2H⁺ → Fe²⁺ + H₂↑",
+    "meaning": "铁与酸"
+  },
+  {
+    "id": "eq-fe-cl2",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "2Fe + 3Cl₂ → 2FeCl₃",
+    "meaning": "铁与氯气"
+  },
+  {
+    "id": "eq-fe3-oh",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓",
+    "meaning": "氢氧化铁沉淀"
+  },
+  {
+    "id": "eq-fe2-oh",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Fe²⁺ + 2OH⁻ → Fe(OH)₂↓",
+    "meaning": "氢氧化亚铁沉淀"
+  },
+  {
+    "id": "eq-fe3-scn",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Fe³⁺ + SCN⁻ ⇌ [FeSCN]²⁺",
+    "meaning": "铁(III)显色"
+  },
+  {
+    "id": "eq-fe2-oxidize",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃",
+    "meaning": "氢氧化亚铁氧化"
+  },
+  {
+    "id": "eq-s-o2",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "S + O₂ → SO₂",
+    "meaning": "硫燃烧"
+  },
+  {
+    "id": "eq-so2-o2",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "2SO₂ + O₂ ⇌ 2SO₃",
+    "meaning": "二氧化硫催化氧化"
+  },
+  {
+    "id": "eq-so2-br2",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "SO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr",
+    "meaning": "二氧化硫还原溴"
+  },
+  {
+    "id": "eq-so2-naoh",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "SO₂ + 2OH⁻ → SO₃²⁻ + H₂O",
+    "meaning": "二氧化硫与碱"
+  },
+  {
+    "id": "eq-nh3-water",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "NH₃ + H₂O ⇌ NH₃·H₂O ⇌ NH₄⁺ + OH⁻",
+    "meaning": "氨气溶于水"
+  },
+  {
+    "id": "eq-nh3-hcl",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "NH₃ + HCl → NH₄Cl",
+    "meaning": "氨气与氯化氢"
+  },
+  {
+    "id": "eq-nh4-oh",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "NH₄⁺ + OH⁻ →(加热) NH₃↑ + H₂O",
+    "meaning": "铵根检验"
+  },
+  {
+    "id": "eq-nh3-o2",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "4NH₃ + 5O₂ →(催化剂) 4NO + 6H₂O",
+    "meaning": "氨催化氧化"
+  },
+  {
+    "id": "eq-no-o2",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "2NO + O₂ → 2NO₂",
+    "meaning": "一氧化氮氧化"
+  },
+  {
+    "id": "eq-no2-water",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "3NO₂ + H₂O → 2HNO₃ + NO",
+    "meaning": "二氧化氮与水"
+  },
+  {
+    "id": "eq-h2-combustion",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "2H₂ + O₂ → 2H₂O",
+    "meaning": "氢气燃烧"
+  },
+  {
+    "id": "eq-ch4-combustion",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "meaning": "甲烷燃烧"
+  },
+  {
+    "id": "eq-zn-cu",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+    "meaning": "锌铜电池"
+  },
+  {
+    "id": "eq-cuo-h2",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CuO + H₂ →(加热) Cu + H₂O",
+    "meaning": "氢气还原氧化铜"
+  },
+  {
+    "id": "eq-rate-h2o2",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "2H₂O₂ →(MnO₂) 2H₂O + O₂↑",
+    "meaning": "过氧化氢分解"
+  },
+  {
+    "id": "eq-ch4-cl2",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₄ + Cl₂ →(光照) CH₃Cl + HCl",
+    "meaning": "甲烷取代"
+  },
+  {
+    "id": "eq-ethene-br2",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₂=CH₂ + Br₂ → BrCH₂CH₂Br",
+    "meaning": "乙烯使溴褪色"
+  },
+  {
+    "id": "eq-ethene-h2",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₂=CH₂ + H₂ →(催化剂) CH₃CH₃",
+    "meaning": "乙烯加氢"
+  },
+  {
+    "id": "eq-ethene-poly",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "nCH₂=CH₂ →(催化剂) [—CH₂—CH₂—]ₙ",
+    "meaning": "乙烯加聚"
+  },
+  {
+    "id": "eq-ethanol-o2",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "2C₂H₅OH + O₂ →(Cu/加热) 2CH₃CHO + 2H₂O",
+    "meaning": "乙醇催化氧化"
+  },
+  {
+    "id": "eq-ethanol-na",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑",
+    "meaning": "乙醇与钠"
+  },
+  {
+    "id": "eq-acetic-naoh",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₃COOH + NaOH → CH₃COONa + H₂O",
+    "meaning": "乙酸中和"
+  },
+  {
+    "id": "eq-acetic-bicarbonate",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₃COOH + NaHCO₃ → CH₃COONa + CO₂↑ + H₂O",
+    "meaning": "乙酸与碳酸氢钠"
+  },
+  {
+    "id": "eq-ester",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₃COOH + C₂H₅OH ⇌(浓硫酸/加热) CH₃COOC₂H₅ + H₂O",
+    "meaning": "乙酸乙酯"
+  },
+  {
+    "id": "eq-glucose-silver",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "葡萄糖 + 2[Ag(NH₃)₂]OH → 葡萄糖酸铵 + 2Ag↓ + 3NH₃ + H₂O",
+    "meaning": "葡萄糖银镜"
+  },
+  {
+    "id": "eq-starch-hydrolysis",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "(C₆H₁₀O₅)ₙ + nH₂O →(酸/酶) nC₆H₁₂O₆",
+    "meaning": "淀粉水解"
+  },
+  {
+    "id": "eq-acetic-ion",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "CH₃COOH ⇌ H⁺ + CH₃COO⁻",
+    "meaning": "醋酸电离"
+  },
+  {
+    "id": "eq-ammonia-ion",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "NH₃·H₂O ⇌ NH₄⁺ + OH⁻",
+    "meaning": "一水合氨电离"
+  },
+  {
+    "id": "eq-ammonium-hydrolysis",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "NH₄⁺ + H₂O ⇌ NH₃·H₂O + H⁺",
+    "meaning": "铵根水解"
+  },
+  {
+    "id": "eq-carbonate-hydrolysis",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻",
+    "meaning": "碳酸根水解"
+  },
+  {
+    "id": "eq-water-ion",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "H₂O ⇌ H⁺ + OH⁻",
+    "meaning": "水的电离"
+  },
+  {
+    "id": "eq-caco3-dissolve",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "CaCO₃ ⇌ Ca²⁺ + CO₃²⁻",
+    "meaning": "碳酸钙溶解平衡"
+  },
+  {
+    "id": "eq-daniell",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+    "meaning": "锌铜原电池"
+  },
+  {
+    "id": "eq-cuso4-electrolysis",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "2Cu²⁺ + 2H₂O →(通电) 2Cu + O₂↑ + 4H⁺",
+    "meaning": "电解硫酸铜"
+  },
+  {
+    "id": "eq-water-electrolysis",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "2H₂O →(通电) 2H₂↑ + O₂↑",
+    "meaning": "水的电解"
+  },
+  {
+    "id": "eq-ammonia-coordinate",
+    "group": "选择性必修2 · 结构与性质",
+    "equation": "H⁺ + :NH₃ → NH₄⁺",
+    "meaning": "配位键形成"
+  },
+  {
+    "id": "eq-cuso4-complex",
+    "group": "选择性必修2 · 结构与性质",
+    "equation": "Cu²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄]²⁺",
+    "meaning": "铜氨配合物"
+  },
+  {
+    "id": "eq-alkane-combustion",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → nCO₂ + (n+1)H₂O",
+    "meaning": "烷烃燃烧通式"
+  },
+  {
+    "id": "eq-ethyne-h2",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "HC≡CH + 2H₂ →(催化剂) CH₃CH₃",
+    "meaning": "乙炔加氢"
+  },
+  {
+    "id": "eq-benzene-sub",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "C₆H₆ + Br₂ →(FeBr₃) C₆H₅Br + HBr",
+    "meaning": "苯的取代"
+  },
+  {
+    "id": "eq-chloroethane-hydrolysis",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "C₂H₅Cl + NaOH →(水/加热) C₂H₅OH + NaCl",
+    "meaning": "卤代烃水解"
+  },
+  {
+    "id": "eq-ethanol-dehydrate",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "C₂H₅OH →(浓硫酸/170℃) CH₂=CH₂ + H₂O",
+    "meaning": "乙醇脱水"
+  },
+  {
+    "id": "eq-phenol-naoh",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "C₆H₅OH + NaOH → C₆H₅ONa + H₂O",
+    "meaning": "苯酚酸性"
+  },
+  {
+    "id": "eq-formaldehyde-silver",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "HCHO + 2[Ag(NH₃)₂]OH → HCOONH₄ + 2Ag↓ + 3NH₃ + H₂O",
+    "meaning": "醛的银镜"
+  },
+  {
+    "id": "eq-ester-hydrolysis",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "CH₃COOC₂H₅ + H₂O ⇌(酸/加热) CH₃COOH + C₂H₅OH",
+    "meaning": "酯水解"
+  },
+  {
+    "id": "eq-sucrose-hydrolysis",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "C₁₂H₂₂O₁₁ + H₂O →(酸/酶) C₆H₁₂O₆ + C₆H₁₂O₆",
+    "meaning": "蔗糖水解"
+  },
+  {
+    "id": "eq-nylon",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "二元胺 + 二元酸 → 聚酰胺 + 水",
+    "meaning": "缩聚示意"
+  },
+  {
+    "id": "eq-na-o2",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "4Na + O₂ → 2Na₂O",
+    "meaning": "钠与氧气"
+  },
+  {
+    "id": "eq-na2o-water",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "Na₂O + H₂O → 2NaOH",
+    "meaning": "氧化钠与水"
+  },
+  {
+    "id": "eq-carbonate-hcl-molecular",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "Na₂CO₃ + 2HCl → 2NaCl + CO₂↑ + H₂O",
+    "meaning": "碳酸钠与盐酸"
+  },
+  {
+    "id": "eq-bicarbonate-hcl-molecular",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "NaHCO₃ + HCl → NaCl + CO₂↑ + H₂O",
+    "meaning": "碳酸氢钠与盐酸"
+  },
+  {
+    "id": "eq-caco3-bicarbonate",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂",
+    "meaning": "碳酸钙与二氧化碳和水"
+  },
+  {
+    "id": "eq-chlorine-bromide",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂",
+    "meaning": "氯气置换溴离子"
+  },
+  {
+    "id": "eq-hclo-ion",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "HClO ⇌ H⁺ + ClO⁻",
+    "meaning": "次氯酸电离"
+  },
+  {
+    "id": "eq-chlorine-caoh",
+    "group": "必修第一册 · 钠和氯",
+    "equation": "2Cl₂ + 2Ca(OH)₂ → CaCl₂ + Ca(ClO)₂ + 2H₂O",
+    "meaning": "制取漂白粉"
+  },
+  {
+    "id": "eq-fe2-cl2",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻",
+    "meaning": "亚铁离子被氧化"
+  },
+  {
+    "id": "eq-fe2-permanganate",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O",
+    "meaning": "高锰酸根氧化亚铁离子"
+  },
+  {
+    "id": "eq-al-hydroxide",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Al³⁺ + 3OH⁻ → Al(OH)₃↓",
+    "meaning": "铝离子与碱"
+  },
+  {
+    "id": "eq-al-hydroxide-excess",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻",
+    "meaning": "氢氧化铝溶于强碱"
+  },
+  {
+    "id": "eq-cu-hydroxide-heat",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Cu(OH)₂ →(加热) CuO + H₂O",
+    "meaning": "氢氧化铜受热分解"
+  },
+  {
+    "id": "eq-mg-acid",
+    "group": "必修第一册 · 铁与金属材料",
+    "equation": "Mg + 2H⁺ → Mg²⁺ + H₂↑",
+    "meaning": "镁与酸"
+  },
+  {
+    "id": "eq-so2-water",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "SO₂ + H₂O ⇌ H₂SO₃",
+    "meaning": "二氧化硫溶于水"
+  },
+  {
+    "id": "eq-so2-limewater",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "SO₂ + Ca(OH)₂ → CaSO₃↓ + H₂O",
+    "meaning": "二氧化硫与石灰水"
+  },
+  {
+    "id": "eq-so3-water",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "SO₃ + H₂O → H₂SO₄",
+    "meaning": "三氧化硫与水"
+  },
+  {
+    "id": "eq-ammonium-lab",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "2NH₄Cl + Ca(OH)₂ →(加热) CaCl₂ + 2NH₃↑ + 2H₂O",
+    "meaning": "实验室制氨气"
+  },
+  {
+    "id": "eq-ammonia-sulfuric",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "2NH₃ + H₂SO₄ → (NH₄)₂SO₄",
+    "meaning": "氨与硫酸"
+  },
+  {
+    "id": "eq-soda-lime",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "Na₂CO₃ + Ca(OH)₂ → 2NaOH + CaCO₃↓",
+    "meaning": "苛化制碱"
+  },
+  {
+    "id": "eq-colloid-hydrolysis",
+    "group": "必修第二册 · 硫和氮",
+    "equation": "FeCl₃ + 3H₂O →(沸水) Fe(OH)₃(胶体) + 3HCl",
+    "meaning": "制备氢氧化铁胶体"
+  },
+  {
+    "id": "eq-ethanol-combustion",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+    "meaning": "乙醇燃烧"
+  },
+  {
+    "id": "eq-ethyl-acetate-base",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH",
+    "meaning": "乙酸乙酯碱性水解"
+  },
+  {
+    "id": "eq-zinc-acid",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "Zn + 2H⁺ → Zn²⁺ + H₂↑",
+    "meaning": "锌与酸"
+  },
+  {
+    "id": "eq-bromine-displacement",
+    "group": "必修第二册 · 能量与有机化合物",
+    "equation": "Br₂ + 2I⁻ → 2Br⁻ + I₂",
+    "meaning": "溴置换碘离子"
+  },
+  {
+    "id": "eq-acetate-buffer-acid",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "CH₃COO⁻ + H⁺ ⇌ CH₃COOH",
+    "meaning": "醋酸根消耗氢离子"
+  },
+  {
+    "id": "eq-acetate-buffer-base",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O",
+    "meaning": "醋酸消耗氢氧根"
+  },
+  {
+    "id": "eq-brine-electrolysis",
+    "group": "选择性必修1 · 反应原理",
+    "equation": "2NaCl + 2H₂O →(通电) 2NaOH + H₂↑ + Cl₂↑",
+    "meaning": "氯碱工业总反应"
+  },
+  {
+    "id": "eq-saponification",
+    "group": "选择性必修3 · 有机化学基础",
+    "equation": "C₃H₅(OOCR)₃ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa",
+    "meaning": "油脂皂化通式"
+  }
+]

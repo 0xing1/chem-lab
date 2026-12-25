@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "contentVersion": "curriculum-2026-12-21-r4"
+  },
+  "chapters": [
+    {
+      "id": "b1c1",
+      "name": "必修第一册 · 第一章 物质及其变化",
+      "book": "必修第一册",
+      "module": "basics",
+      "topicIds": [
+        "matter-classification",
+        "ion-reaction-writing",
+        "redox-basic",
+        "classify",
+        "ions",
+        "precipitate",
+        "redox",
+        "experiment"
+      ]
+    },
+    {
+      "id": "b1c2",
+      "name": "必修第一册 · 第二章 海水中的重要元素——钠和氯",
+      "book": "必修第一册",
+      "module": "basics",
+      "topicIds": [
+        "sodium-properties",
+        "sodium-carbonate",
+        "chlorine",
+        "amount-substance",
+        "moles",
+        "sodium",
+        "halogen"
+      ]
+    },
+    {
+      "id": "b1c3",
+      "name": "必修第一册 · 第三章 铁 金属材料",
+      "book": "必修第一册",
+      "module": "basics",
+      "topicIds": [
+        "iron-metal",
+        "iron-compounds",
+        "metal-materials",
+        "iron-topic",
+        "alloy"
+      ]
+    },
+    {
+      "id": "b1c4",
+      "name": "必修第一册 · 第四章 物质结构 元素周期律",
+      "book": "必修第一册",
+      "module": "basics",
+      "topicIds": [
+        "atom-periodic-table",
+        "periodic-law",
+        "chemical-bond",
+        "periodic-experiment",
+        "period"
+      ]
+    },
+    {
+      "id": "b2c5",
+      "name": "必修第二册 · 第五章 化工生产中的重要非金属元素",
+      "book": "必修第二册",
+      "module": "materials",
+      "topicIds": [
+        "sulfur",
+        "sulfuric-acid",
+        "nitrogen",
+        "nonmetal-environment",
+        "s-n",
+        "silicon"
+      ]
+    },
+    {
+      "id": "b2c6",
+      "name": "必修第二册 · 第六章 化学反应与能量",
+      "book": "必修第二册",
+      "module": "materials",
+      "topicIds": [
+        "energy-change",
+        "electrochemical-energy",
+        "rate-limit",
+        "fuel-energy",
+        "energy-intro",
+        "cell-intro",
+        "rate-intro"
+      ]
+    },
+    {
+      "id": "b2c7",
+      "name": "必修第二册 · 第七章 有机化合物",
+      "book": "必修第二册",
+      "module": "materials",
+      "topicIds": [
+        "organic-carbon",
+        "ethylene-polymer",
+        "ethanol-acetic",
+        "nutrition",
+        "organic-safety",
+        "organic-intro"
+      ]
+    },
+    {
+      "id": "b2c8",
+      "name": "必修第二册 · 第八章 化学与可持续发展",
+      "book": "必修第二册",
+      "module": "materials",
+      "topicIds": [
+        "resource-utilization",
+        "chemical-products",
+        "green-chemistry"
+      ]
+    },
+    {
+      "id": "s1c1",
+      "name": "选择性必修1 · 第一章 化学反应的热效应",
+      "book": "选择性必修1",
+      "module": "principles",
+      "topicIds": [
+        "reaction-heat",
+        "bond-energy",
+        "hess-law",
+        "enthalpy"
+      ]
+    },
+    {
+      "id": "s1c2",
+      "name": "选择性必修1 · 第二章 化学反应速率与化学平衡",
+      "book": "选择性必修1",
+      "module": "principles",
+      "topicIds": [
+        "rate-definition",
+        "rate-factors",
+        "equilibrium-state",
+        "equilibrium-shift",
+        "reaction-direction",
+        "kinetics",
+        "equilibrium",
+        "shift"
+      ]
+    },
+    {
+      "id": "s1c3",
+      "name": "选择性必修1 · 第三章 水溶液中的离子反应与平衡",
+      "book": "选择性必修1",
+      "module": "principles",
+      "topicIds": [
+        "weak-electrolyte",
+        "water-ionization",
+        "salt-hydrolysis",
+        "buffer-solution",
+        "solubility-equilibrium",
+        "acid-base",
+        "titration",
+        "hydrolysis",
+        "solubility"
+      ]
+    },
+    {
+      "id": "s1c4",
+      "name": "选择性必修1 · 第四章 化学反应与电能",
+      "book": "选择性必修1",
+      "module": "principles",
+      "topicIds": [
+        "primary-cell",
+        "electrolysis",
+        "chemical-battery",
+        "corrosion-protection",
+        "electrochem",
+        "corrosion"
+      ]
+    },
+    {
+      "id": "s2c1",
+      "name": "选择性必修2 · 第一章 原子结构与性质",
+      "book": "选择性必修2",
+      "module": "structure",
+      "topicIds": [
+        "quantum-numbers",
+        "electron-configuration",
+        "periodic-properties",
+        "element-position",
+        "orbitals",
+        "periodic-deep"
+      ]
+    },
+    {
+      "id": "s2c2",
+      "name": "选择性必修2 · 第二章 分子结构与性质",
+      "book": "选择性必修2",
+      "module": "structure",
+      "topicIds": [
+        "covalent-bond",
+        "molecule-shape",
+        "molecular-polarity",
+        "coordination-intro",
+        "bonds",
+        "shapes",
+        "polarity",
+        "coordination"
+      ]
+    },
+    {
+      "id": "s2c3",
+      "name": "选择性必修2 · 第三章 晶体结构与性质",
+      "book": "选择性必修2",
+      "module": "structure",
+      "topicIds": [
+        "crystal-basics",
+        "molecular-crystal",
+        "metal-crystal",
+        "ionic-crystal",
+        "supramolecule",
+        "crystals",
+        "crystal-types"
+      ]
+    },
+    {
+      "id": "s3c0",
+      "name": "选择性必修3 · 引言",
+      "book": "选择性必修3",
+      "module": "organic",
+      "topicIds": [
+        "organic-history",
+        "green-organic"
+      ]
+    },
+    {
+      "id": "s3c1",
+      "name": "选择性必修3 · 第一章 有机化合物的结构特点与研究方法",
+      "book": "选择性必修3",
+      "module": "organic",
+      "topicIds": [
+        "organic-classification",
+        "organic-structure",
+        "organic-naming",
+        "organic-analysis",
+        "groups",
+        "isomer",
+        "structure-methods"
+      ]
+    },
+    {
+      "id": "s3c2",
+      "name": "选择性必修3 · 第二章 烃",
+      "book": "选择性必修3",
+      "module": "organic",
+      "topicIds": [
+        "alkane",
+        "alkene",
+        "alkyne",
+        "aromatic",
+        "hydrocarbons"
+      ]
+    },
+    {
+      "id": "s3c3",
+      "name": "选择性必修3 · 第三章 烃的衍生物",
+      "book": "选择性必修3",
+      "module": "organic",
+      "topicIds": [
+        "haloalkane",
+        "alcohol",
+        "phenol",
+        "aldehyde-ketone",
+        "carboxylic-acid",
+        "organic-synthesis",
+        "alcohol-phenol",
+        "carbonyl",
+        "ester"
+      ]
+    },
+    {
+      "id": "s3c4",
+      "name": "选择性必修3 · 第四章 生物大分子",
+      "book": "选择性必修3",
+      "module": "organic",
+      "topicIds": [
+        "carbohydrate",
+        "lipid",
+        "protein",
+        "nucleic-acid",
+        "bio-molecules"
+      ]
+    },
+    {
+      "id": "s3c5",
+      "name": "选择性必修3 · 第五章 合成高分子",
+      "book": "选择性必修3",
+      "module": "organic",
+      "topicIds": [
+        "addition-polymer",
+        "condensation-polymer",
+        "polymer-materials",
+        "polymers"
+      ]
+    }
+  ]
+}

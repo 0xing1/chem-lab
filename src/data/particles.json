@@ -1,0 +1,172 @@
+{
+  "h": {
+    "formula": "H⁺",
+    "atoms": {
+      "H": 1
+    },
+    "charge": 1,
+    "phase": "aq"
+  },
+  "oh": {
+    "formula": "OH⁻",
+    "atoms": {
+      "O": 1,
+      "H": 1
+    },
+    "charge": -1,
+    "phase": "aq"
+  },
+  "na": {
+    "formula": "Na⁺",
+    "atoms": {
+      "Na": 1
+    },
+    "charge": 1,
+    "phase": "aq"
+  },
+  "cl": {
+    "formula": "Cl⁻",
+    "atoms": {
+      "Cl": 1
+    },
+    "charge": -1,
+    "phase": "aq"
+  },
+  "ca": {
+    "formula": "Ca²⁺",
+    "atoms": {
+      "Ca": 1
+    },
+    "charge": 2,
+    "phase": "aq"
+  },
+  "co3": {
+    "formula": "CO₃²⁻",
+    "atoms": {
+      "C": 1,
+      "O": 3
+    },
+    "charge": -2,
+    "phase": "aq"
+  },
+  "hco3": {
+    "formula": "HCO₃⁻",
+    "atoms": {
+      "H": 1,
+      "C": 1,
+      "O": 3
+    },
+    "charge": -1,
+    "phase": "aq"
+  },
+  "co2": {
+    "formula": "CO₂",
+    "atoms": {
+      "C": 1,
+      "O": 2
+    },
+    "charge": 0,
+    "phase": "gas"
+  },
+  "h2o": {
+    "formula": "H₂O",
+    "atoms": {
+      "H": 2,
+      "O": 1
+    },
+    "charge": 0,
+    "phase": "solvent"
+  },
+  "caco3": {
+    "formula": "CaCO₃",
+    "atoms": {
+      "Ca": 1,
+      "C": 1,
+      "O": 3
+    },
+    "charge": 0,
+    "phase": "solid",
+    "color": "#eaf2f3",
+    "name": "白色固体",
+    "precipitate": true
+  },
+  "cu": {
+    "formula": "Cu²⁺",
+    "atoms": {
+      "Cu": 1
+    },
+    "charge": 2,
+    "phase": "aq"
+  },
+  "so4": {
+    "formula": "SO₄²⁻",
+    "atoms": {
+      "S": 1,
+      "O": 4
+    },
+    "charge": -2,
+    "phase": "aq"
+  },
+  "cuoh2": {
+    "formula": "Cu(OH)₂",
+    "atoms": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+    },
+    "charge": 0,
+    "phase": "solid",
+    "color": "#5fc6fa",
+    "name": "蓝色沉淀",
+    "precipitate": true
+  },
+  "fe3": {
+    "formula": "Fe³⁺",
+    "atoms": {
+      "Fe": 1
+    },
+    "charge": 3,
+    "phase": "aq"
+  },
+  "fe2": {
+    "formula": "Fe²⁺",
+    "atoms": {
+      "Fe": 1
+    },
+    "charge": 2,
+    "phase": "aq"
+  },
+  "feoh3": {
+    "formula": "Fe(OH)₃",
+    "atoms": {
+      "Fe": 1,
+      "O": 3,
+      "H": 3
+    },
+    "charge": 0,
+    "phase": "solid",
+    "color": "#b7654c",
+    "name": "红褐色沉淀",
+    "precipitate": true
+  },
+  "iron": {
+    "formula": "Fe",
+    "atoms": {
+      "Fe": 1
+    },
+    "charge": 0,
+    "phase": "solid",
+    "color": "#7f8d98",
+    "name": "铁"
+  },
+  "copper": {
+    "formula": "Cu",
+    "atoms": {
+      "Cu": 1
+    },
+    "charge": 0,
+    "phase": "solid",
+    "color": "#d68a58",
+    "name": "红色铜"
+  }
+}

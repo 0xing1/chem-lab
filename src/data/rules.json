@@ -1,0 +1,174 @@
+[
+  {
+    "id": "neutral",
+    "name": "酸碱中和",
+    "uses": {
+      "h": 1,
+      "oh": 1
+    },
+    "makes": {
+      "h2o": 1
+    },
+    "visual": "clear",
+    "observation": "溶液外观可以保持透明。",
+    "why": "模型中的 H⁺ 和 OH⁻ 都减少，生成水。Na⁺ 与 Cl⁻ 保留在溶液中。透明外观也可能对应酸过量。",
+    "topic": "ions"
+  },
+  {
+    "id": "carbonate-acid-first",
+    "name": "碳酸根接受质子",
+    "uses": {
+      "co3": 1,
+      "h": 1
+    },
+    "makes": {
+      "hco3": 1
+    },
+    "visual": "clear",
+    "observation": "这一步可能看不到明显气泡。",
+    "why": "CO₃²⁻ 先转为 HCO₃⁻。继续加酸后，可以进入生成二氧化碳的一步。",
+    "topic": "sodium"
+  },
+  {
+    "id": "bicarbonate-acid",
+    "name": "碳酸氢根与酸反应",
+    "uses": {
+      "hco3": 1,
+      "h": 1
+    },
+    "makes": {
+      "co2": 1,
+      "h2o": 1
+    },
+    "visual": "gas",
+    "observation": "溶液中冒出气泡。",
+    "why": "规则给出的产物是 CO₂ 和水。只看见气泡，实验上还需要别的证据才能判断气体种类。",
+    "topic": "sodium"
+  },
+  {
+    "id": "chalk-acid",
+    "name": "碳酸钙与酸反应",
+    "uses": {
+      "caco3": 1,
+      "h": 2
+    },
+    "makes": {
+      "ca": 1,
+      "co2": 1,
+      "h2o": 1
+    },
+    "visual": "gas",
+    "observation": "白色固体减少，液体内出现气泡。",
+    "why": "白色固体中的碳酸根进入反应，生成 CO₂ 和水，钙以 Ca²⁺ 留在溶液中。等量加水样本用于对照。",
+    "topic": "precipitate"
+  },
+  {
+    "id": "copper-hydroxide-acid",
+    "name": "氢氧化铜与酸反应",
+    "uses": {
+      "cuoh2": 1,
+      "h": 2
+    },
+    "makes": {
+      "cu": 1,
+      "h2o": 2
+    },
+    "visual": "clear",
+    "observation": "蓝色沉淀减少，溶液中的 Cu²⁺ 增加。",
+    "why": "H⁺ 消耗沉淀中的氢氧根，Cu²⁺ 回到溶液。沉淀的生成和消失要结合条件判断。",
+    "topic": "precipitate"
+  },
+  {
+    "id": "iron-hydroxide-acid",
+    "name": "氢氧化铁与酸反应",
+    "uses": {
+      "feoh3": 1,
+      "h": 3
+    },
+    "makes": {
+      "fe3": 1,
+      "h2o": 3
+    },
+    "visual": "clear",
+    "observation": "红褐色沉淀减少。",
+    "why": "H⁺ 与 Fe(OH)₃ 中的氢氧根反应，Fe³⁺ 重新进入溶液。",
+    "topic": "iron-topic"
+  },
+  {
+    "id": "bicarbonate-base",
+    "name": "碳酸氢根与碱反应",
+    "uses": {
+      "hco3": 1,
+      "oh": 1
+    },
+    "makes": {
+      "co3": 1,
+      "h2o": 1
+    },
+    "visual": "clear",
+    "observation": "主反应可能没有明显颜色或气泡变化。",
+    "why": "HCO₃⁻ 可以向 OH⁻ 提供质子，得到 CO₃²⁻ 和水。",
+    "topic": "sodium"
+  },
+  {
+    "id": "chalk-precipitate",
+    "name": "生成碳酸钙沉淀",
+    "uses": {
+      "ca": 1,
+      "co3": 1
+    },
+    "makes": {
+      "caco3": 1
+    },
+    "visual": "precipitate",
+    "observation": "液体变浑浊，白色固体逐渐沉积。",
+    "why": "Ca²⁺ 和 CO₃²⁻ 形成难溶固体。Na⁺ 和 Cl⁻ 仍处于溶液中。",
+    "topic": "precipitate"
+  },
+  {
+    "id": "blue-precipitate",
+    "name": "生成蓝色氢氧化铜",
+    "uses": {
+      "cu": 1,
+      "oh": 2
+    },
+    "makes": {
+      "cuoh2": 1
+    },
+    "visual": "precipitate",
+    "observation": "出现蓝色沉淀。",
+    "why": "Cu²⁺ 与 OH⁻ 结合，形成难溶的 Cu(OH)₂。溶液里的蓝色与固体的蓝色要分别记录。",
+    "topic": "precipitate"
+  },
+  {
+    "id": "brown-precipitate",
+    "name": "生成红褐色氢氧化铁",
+    "uses": {
+      "fe3": 1,
+      "oh": 3
+    },
+    "makes": {
+      "feoh3": 1
+    },
+    "visual": "precipitate",
+    "observation": "出现红褐色沉淀。",
+    "why": "Fe³⁺ 与 OH⁻ 反应，生成难溶的 Fe(OH)₃。",
+    "topic": "iron-topic"
+  },
+  {
+    "id": "iron-copper",
+    "name": "铁与铜离子的置换",
+    "uses": {
+      "iron": 1,
+      "cu": 1
+    },
+    "makes": {
+      "fe2": 1,
+      "copper": 1
+    },
+    "visual": "deposit",
+    "observation": "铁表面出现红色铜，溶液中的蓝色减弱。",
+    "why": "Fe 失电子变成 Fe²⁺，Cu²⁺ 得到电子成为 Cu。电子转移和元素守恒可以同时从方程式核对。",
+    "topic": "redox"
+  }
+]

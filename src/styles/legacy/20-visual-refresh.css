@@ -1,0 +1,371 @@
+
+    /* Virtual lab visual system. The chemistry engine and interaction selectors stay unchanged. */
+    :root {
+      color-scheme: dark;
+      --ink: #d9f1f3;
+      --muted: #8eaab4;
+      --paper: rgba(8, 25, 37, .88);
+      --page: #06131e;
+      --line: rgba(121, 201, 205, .22);
+      --soft: rgba(91, 227, 207, .14);
+      --teal: #65e4d1;
+      --teal-dark: #b9fff3;
+      --stage: #071b29;
+      --radius: 18px;
+      --mono: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+    }
+
+    html { background: #06131e; }
+    body {
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 13% -10%, rgba(34, 109, 125, .34), transparent 36%),
+        radial-gradient(ellipse at 98% 42%, rgba(24, 95, 109, .22), transparent 34%),
+        linear-gradient(145deg, #06131e 0%, #091c29 52%, #06131e 100%);
+      color: var(--ink);
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      z-index: 0;
+      inset: 0;
+      pointer-events: none;
+      opacity: .26;
+      background-image:
+        linear-gradient(rgba(130, 219, 219, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(130, 219, 219, .05) 1px, transparent 1px);
+      background-size: 58px 58px;
+      mask-image: linear-gradient(180deg, #000 0%, #000 57%, transparent 100%);
+    }
+    .topbar, main { position: relative; z-index: 1; }
+    .topbar {
+      border-bottom: 1px solid rgba(128, 203, 207, .2);
+      background: rgba(5, 18, 28, .84);
+      box-shadow: 0 16px 48px rgba(0, 0, 0, .18);
+      backdrop-filter: blur(18px);
+    }
+    .top-inner { max-width: 1600px; min-height: 76px; padding: 0 34px; }
+    .brand { gap: 13px; }
+    .brand-icon {
+      width: 43px; height: 43px; flex-basis: 43px;
+      border: 1px solid rgba(117, 237, 222, .45);
+      background: linear-gradient(145deg, #123d4c, #071c2b);
+      box-shadow: inset 0 0 20px rgba(78, 225, 207, .12), 0 0 24px rgba(55, 194, 188, .14);
+    }
+    .brand strong { color: #f0feff; letter-spacing: .09em; }
+    .brand small { color: #8db1ba; }
+    .top-nav { gap: 5px; }
+    .top-nav button {
+      border-bottom: 2px solid transparent;
+      padding: 0 17px;
+      color: #8ba7b2;
+      letter-spacing: .02em;
+    }
+    .top-nav button:hover { color: #dcfffb; background: rgba(105, 222, 207, .07); }
+    .top-nav button[aria-current="page"] {
+      border-bottom-color: var(--teal);
+      color: #d9fffa;
+      text-shadow: 0 0 18px rgba(101, 228, 209, .34);
+    }
+    .top-actions { color: #a4c0c7; }
+    .offline { color: #a4c0c7; }
+    .offline::before { background: #68e2c9; box-shadow: 0 0 12px rgba(104, 226, 201, .85); }
+    main { max-width: 1600px; padding: 28px 34px 42px; }
+    .intro { margin-bottom: 18px; }
+    .intro h1 {
+      color: #effcff;
+      font-size: clamp(30px, 3.3vw, 43px);
+      letter-spacing: -.06em;
+      text-shadow: 0 10px 40px rgba(0, 0, 0, .28);
+    }
+    .intro h1::after {
+      content: " / REACTION BAY";
+      display: inline-block;
+      margin-left: 12px;
+      color: #68dccc;
+      font: 650 11px var(--mono);
+      letter-spacing: .1em;
+      vertical-align: middle;
+      transform: translateY(-3px);
+    }
+    .intro p { color: #94b1bb; }
+    .scenarios {
+      padding: 5px;
+      border: 1px solid rgba(122, 204, 206, .2);
+      border-radius: 14px;
+      background: rgba(12, 38, 50, .75);
+      box-shadow: inset 0 1px rgba(255, 255, 255, .05), 0 12px 28px rgba(0, 0, 0, .12);
+    }
+    .scenarios button, .filters button, .record-tabs button, .module-tabs button {
+      color: #8eaeb7;
+      border-radius: 9px;
+    }
+    .scenarios button:hover, .filters button:hover, .record-tabs button:hover, .module-tabs button:hover { color: #dcfffb; background: rgba(103, 226, 211, .08); }
+    .scenarios button[aria-pressed="true"], .filters button[aria-pressed="true"],
+    .record-tabs button[aria-pressed="true"], .module-tabs button[aria-pressed="true"] {
+      color: #e5fffb;
+      border-color: rgba(101, 228, 209, .46);
+      background: linear-gradient(135deg, rgba(68, 164, 157, .32), rgba(14, 58, 68, .7));
+      box-shadow: inset 0 0 16px rgba(85, 229, 207, .08), 0 0 18px rgba(57, 181, 171, .1);
+    }
+    .lab-grid { grid-template-columns: minmax(235px, 270px) minmax(0, 1fr) minmax(285px, 330px); gap: 15px; }
+    .panel {
+      border: 1px solid rgba(122, 204, 206, .23);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(12, 34, 47, .9), rgba(5, 20, 31, .86));
+      box-shadow: 0 20px 54px rgba(0, 0, 0, .16), inset 0 1px rgba(255, 255, 255, .04);
+      backdrop-filter: blur(18px);
+    }
+    .cabinet-drawer, .report { background: rgba(7, 26, 38, .76); }
+    .cabinet, .report { padding: 16px; }
+    .cabinet .panel-head, .report .panel-head { align-items: center; }
+    .cabinet h2, .report h2 { color: #e2fbfb; }
+    .cabinet .panel-head h2::before, .report .panel-head h2::before {
+      content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 8px 2px 0;
+      border: 1px solid #69e4d1; border-radius: 2px; box-shadow: 0 0 12px rgba(105, 228, 209, .5);
+    }
+    .count { color: #7fa1ab; }
+    .search, .curriculum-select {
+      border: 1px solid rgba(125, 203, 207, .25);
+      background: rgba(7, 23, 34, .78);
+      color: #e4f9fa;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .02);
+    }
+    .search::placeholder { color: #7f9ba5; }
+    .reagent-list { gap: 7px; }
+    .reagent {
+      min-height: 73px;
+      border: 1px solid rgba(124, 199, 202, .19);
+      border-radius: 11px;
+      color: #d8f2f3;
+      background: linear-gradient(145deg, rgba(22, 52, 64, .72), rgba(6, 25, 37, .76));
+      box-shadow: inset 0 1px rgba(255, 255, 255, .05);
+    }
+    .reagent:hover { border-color: rgba(101, 228, 209, .66); background: rgba(37, 85, 89, .64); transform: translateY(-1px); }
+    .reagent[aria-pressed="true"] { border-color: #63ded0; background: linear-gradient(145deg, rgba(37, 114, 108, .55), rgba(10, 47, 55, .82)); box-shadow: inset 0 0 0 1px rgba(99, 222, 208, .36), 0 0 20px rgba(63, 204, 188, .12); }
+    .reagent .formula { color: #8ab0b9; }
+    .mini-bottle { border-color: #8bc6c8; box-shadow: 0 0 8px rgba(113, 226, 210, .16); }
+    .center { overflow: hidden; background: rgba(4, 17, 27, .82); }
+    .bench {
+      min-height: 518px;
+      padding: 49px 26px 18px;
+      border-bottom: 1px solid rgba(119, 210, 208, .24);
+      background:
+        linear-gradient(180deg, rgba(4, 18, 29, .3), rgba(4, 18, 28, .68) 75%, rgba(3, 12, 20, .86)),
+        var(--bench-asset, radial-gradient(ellipse at 50% 33%, #315d6a, #071723)) center / cover;
+    }
+    .bench::before {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 43%, rgba(87, 226, 218, .12), transparent 29%),
+        linear-gradient(rgba(134, 224, 220, .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(134, 224, 220, .06) 1px, transparent 1px);
+      background-size: auto, 48px 48px, 48px 48px;
+      mask-image: linear-gradient(180deg, #000 0 64%, transparent 96%);
+    }
+    .bench::after {
+      z-index: 1;
+      inset: auto -13% -7% -13%;
+      height: 44%;
+      border-top: 1px solid rgba(132, 221, 216, .26);
+      background:
+        linear-gradient(180deg, rgba(45, 139, 147, .19), rgba(4, 20, 30, .8)),
+        linear-gradient(90deg, rgba(134, 224, 220, .1) 1px, transparent 1px),
+        linear-gradient(0deg, rgba(134, 224, 220, .1) 1px, transparent 1px);
+      background-size: auto, 56px 56px, 56px 56px;
+      transform: perspective(300px) rotateX(55deg);
+      transform-origin: bottom;
+      opacity: .72;
+      box-shadow: 0 -18px 54px rgba(55, 213, 200, .1);
+    }
+    .scene-deck {
+      position: absolute;
+      z-index: 3;
+      top: 18px;
+      left: 26px;
+      right: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: rgba(166, 234, 231, .72);
+      font: 650 10px var(--mono);
+      letter-spacing: .12em;
+    }
+    .scene-deck span:last-child { color: rgba(226, 180, 116, .84); }
+    .bench-header { z-index: 3; }
+    .bench-header h2 { color: #f1ffff; text-shadow: 0 6px 22px rgba(0, 0, 0, .35); }
+    .bench-header p { color: #a7c8cf; }
+    .bench-mode { color: #baf8ed; border-color: rgba(104, 230, 211, .45); background: rgba(7, 40, 47, .52); box-shadow: 0 0 16px rgba(76, 220, 205, .12); }
+    .glass-grid {
+      position: relative;
+      z-index: 3;
+      max-width: 690px;
+      min-height: 310px;
+      margin: 27px auto 4px;
+      gap: 38px;
+    }
+    .glass-grid::before {
+      content: "";
+      position: absolute;
+      left: 14%; right: 14%; bottom: 25px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(124, 236, 226, .8), transparent);
+      box-shadow: 0 0 22px rgba(79, 226, 211, .34);
+    }
+    .target {
+      max-width: 290px;
+      min-height: 300px;
+      padding: 26px 7px 4px;
+      border: 1px solid rgba(105, 220, 213, .12);
+      border-radius: 16px;
+      background: linear-gradient(180deg, rgba(65, 144, 151, .08), transparent 56%);
+    }
+    .target:hover, .target.drag-ready { border-color: rgba(122, 239, 224, .62); background: rgba(95, 207, 195, .1); box-shadow: inset 0 0 36px rgba(93, 220, 207, .09), 0 0 28px rgba(78, 215, 203, .1); }
+    .target::before {
+      content: "CONTROL SAMPLE / A";
+      position: absolute;
+      z-index: 2;
+      top: 9px; left: 0; right: 0;
+      color: rgba(174, 235, 232, .74);
+      font: 650 9px var(--mono);
+      letter-spacing: .11em;
+    }
+    .target[data-side="b"]::before { content: "REACTION SAMPLE / B"; color: rgba(242, 195, 124, .78); }
+    .target::after {
+      content: "";
+      position: absolute;
+      left: 21%; right: 21%; bottom: 35px;
+      height: 1px;
+      background: rgba(114, 231, 219, .33);
+      box-shadow: 0 0 16px rgba(104, 228, 211, .4);
+    }
+    .vessel {
+      width: min(82%, 188px);
+      height: 201px;
+      margin: 13px auto 17px;
+      border-color: rgba(189, 246, 245, .76);
+      border-radius: 0 0 30px 30px;
+      background: linear-gradient(90deg, rgba(159, 231, 238, .18), rgba(124, 221, 224, .03) 38%, transparent 67%, rgba(194, 248, 245, .12));
+      box-shadow: inset 10px 0 16px rgba(174, 240, 242, .1), inset -8px 0 16px rgba(174, 240, 242, .09), inset 0 -4px 13px rgba(191, 248, 242, .22), 0 16px 28px rgba(0, 0, 0, .23), 0 0 30px rgba(77, 213, 204, .12);
+    }
+    .vessel::before { border-color: rgba(212, 255, 253, .9); box-shadow: 0 0 16px rgba(157, 247, 236, .2); }
+    .vessel::after { width: 4px; left: 13%; background: linear-gradient(180deg, rgba(234, 255, 255, .86), transparent); }
+    .liquid { background: linear-gradient(100deg, rgba(213, 255, 255, .24), transparent 45%, rgba(233, 255, 255, .1)), var(--liquid, rgba(98, 193, 208, .56)); box-shadow: 0 -8px 18px rgba(87, 224, 220, .16); }
+    .liquid::before { background: rgba(219, 255, 255, .21); }
+    .graduations { right: 10%; background: repeating-linear-gradient(180deg, rgba(235, 255, 255, .7) 0 1px, transparent 1px 16px); }
+    .sediment { background: radial-gradient(circle at 20% 35%, rgba(255, 255, 255, .65) 0 1px, transparent 1.6px) 0 0 / 9px 9px, linear-gradient(0deg, rgba(9, 27, 35, .32), transparent 75%), var(--solid, #e7fffc); }
+    .sample-caption { color: #dffbfb; font-weight: 650; }
+    .sample-badge { border-color: rgba(143, 237, 229, .68); background: rgba(17, 81, 86, .65); color: #bffff6; box-shadow: 0 0 14px rgba(84, 219, 207, .18); }
+    .target[aria-pressed="true"] .sample-badge { color: #082b2a; background: #9ef5df; border-color: #9ef5df; }
+    .sample-observation { color: #9dc5ca; }
+    .bench-status { z-index: 3; }
+    .bench-status p { color: #c1e2e5; }
+    .progress-track { background: rgba(122, 210, 211, .16); }
+    .progress-track > span { background: linear-gradient(90deg, #6ce1d0, #c3f9e9); box-shadow: 0 0 12px rgba(98, 225, 206, .7); }
+
+    .controls {
+      padding: 15px 18px 13px;
+      background: linear-gradient(180deg, rgba(7, 26, 38, .97), rgba(5, 20, 30, .98));
+      border-top: 1px solid rgba(105, 220, 212, .17);
+    }
+    .selected strong { color: #e7ffff; }
+    .selected span { color: #86aab4; }
+    .amount { border-color: rgba(119, 205, 205, .3); background: rgba(7, 28, 38, .7); }
+    .amount button { color: #8ff3dc; }
+    .amount output { color: #d6f7f4; }
+    .primary { color: #052526; border-color: #6fe5d1; background: linear-gradient(135deg, #76ead4, #38b8ae); box-shadow: 0 0 18px rgba(71, 218, 201, .18); }
+    .primary:hover:not(:disabled) { color: #021c20; background: linear-gradient(135deg, #9affea, #55cfc3); }
+    .secondary, .ghost { border-color: rgba(121, 204, 207, .29); color: #c5e4e5; background: rgba(11, 39, 50, .54); }
+    .secondary:hover:not(:disabled), .ghost:hover:not(:disabled) { color: #ecfffb; border-color: rgba(118, 236, 221, .66); background: rgba(48, 117, 119, .38); }
+    .challenge { border-color: rgba(102, 222, 207, .26); background: linear-gradient(145deg, rgba(19, 70, 71, .72), rgba(7, 35, 42, .78)); }
+    .challenge h3 { color: #c7fff4; }
+    .challenge p { color: #9bc4c1; }
+    .choices button[aria-pressed="true"] { color: #d9fff5; border-color: #67ddcb; background: rgba(61, 148, 136, .48); }
+    .report { position: sticky; top: 18px; }
+    .record-tabs { border-bottom: 1px solid rgba(122, 202, 204, .16); padding-bottom: 8px; }
+    .record { border-left-color: rgba(113, 208, 205, .26); }
+    .record::before { border-color: #69e2d2; background: #0b2936; }
+    .record:first-child::before { background: #69e2d2; box-shadow: 0 0 12px rgba(105, 226, 210, .65); }
+    .record button { color: #a9eee2; }
+    .record p { color: #8eafb6; }
+    .record .unknown { color: #edbf84; }
+    .equation { color: #bdeeea; background: rgba(14, 56, 65, .75); }
+    .particles { border-top-color: rgba(117, 201, 202, .18); }
+    .particle { border-color: rgba(111, 207, 204, .3); background: rgba(13, 57, 65, .72); color: #bfeeea; }
+    .model-note { border-top-color: rgba(122, 202, 204, .18); }
+    .model-note summary { color: #90afb8; }
+    .hint, .quiet { color: #8da9b1; }
+
+    #library-view .panel, #experiments-view .panel, #equations-view .panel { background: linear-gradient(145deg, rgba(10, 31, 43, .9), rgba(5, 20, 30, .88)); }
+    .library-tools { background: rgba(8, 27, 39, .78) !important; }
+    .book-note, .library-meta { color: #91adb5; }
+    .topic, .equation-card { background: linear-gradient(145deg, rgba(14, 41, 54, .86), rgba(7, 25, 36, .9)); }
+    .topic h2, .equation-card h2 { color: #e3fcfc; }
+    .topic p, .topic .point, .equation-card p { color: #98b4bb; }
+    .chapter-heading { color: #74e4d2; border-bottom-color: rgba(113, 205, 204, .22); }
+    .experiment-list button { color: #d5f2f2; }
+    .experiment-list button:hover { border-color: rgba(112, 225, 212, .43); background: rgba(43, 120, 117, .23); }
+    .experiment-list button[aria-pressed="true"] { color: #ecfffb; border-color: #63dacc; background: linear-gradient(145deg, rgba(46, 128, 121, .48), rgba(13, 57, 62, .76)); }
+    .experiment-list small { color: #88a9b0; }
+    .experiment-log li { border-color: rgba(116, 201, 202, .18); background: rgba(10, 35, 46, .78); color: #99b7bd; }
+    .experiment-equation { background: rgba(13, 50, 59, .75); }
+    .experiment-equation code { color: #bdebe7; }
+    .experiment-controls { border-color: rgba(116, 201, 202, .18); background: rgba(8, 29, 40, .72); }
+    .experiment-control { color: #8eaeb5; }
+    .experiment-control select { border-color: rgba(116, 201, 202, .3); color: #e2f7f7; background: #0a2432; }
+    .experiment-step { border-color: rgba(116, 201, 202, .18); background: rgba(9, 30, 40, .8); }
+    .experiment-step.is-current { border-color: rgba(103, 226, 211, .7); background: rgba(33, 104, 101, .3); }
+    .experiment-step.is-done { background: rgba(15, 51, 57, .68); }
+    .step-index { background: rgba(54, 114, 119, .5); color: #bff7ee; }
+    .experiment-step p { color: #88a9b0; }
+    .experiment-feedback { border-color: rgba(102, 222, 207, .28); background: rgba(26, 89, 84, .4); color: #c8fff3; }
+    .equation-card code { background: rgba(13, 52, 61, .72); color: #bdebe7; }
+    dialog { border-color: rgba(119, 207, 208, .32); background: #092331; box-shadow: 0 20px 70px rgba(0, 0, 0, .42); }
+    dialog p, dialog ol { color: #9cb8be; }
+    .help-steps li { color: #b8d7da; }
+    .btn-close { filter: invert(1) grayscale(1) brightness(1.7); }
+
+    @media (max-width: 1210px) {
+      .top-inner, main { padding-left: 24px; padding-right: 24px; }
+      .lab-grid { grid-template-columns: 215px minmax(0, 1fr) 278px; gap: 13px; }
+      .bench { padding-left: 18px; padding-right: 18px; }
+      .scene-deck { left: 18px; right: 18px; }
+      .glass-grid { gap: 20px; }
+    }
+    @media (max-width: 1020px) {
+      .lab-grid { grid-template-columns: 228px minmax(0, 1fr); }
+      .report { grid-column: 1 / -1; position: static; }
+      .report .records { max-height: 230px; }
+    }
+    @media (max-width: 710px) {
+      .top-inner { padding: 6px 14px 0; }
+      main { padding: 18px 12px 26px; }
+      .intro h1::after { display: block; margin: 9px 0 0; transform: none; }
+      .lab-grid { grid-template-columns: minmax(0, 1fr); }
+      .center { grid-row: 1; }
+      .bench { min-height: 465px; padding: 46px 13px 14px; }
+      .scene-deck { left: 13px; right: 13px; font-size: 8px; }
+      .glass-grid { min-height: 278px; margin-top: 20px; gap: 9px; }
+      .target { min-height: 268px; padding-top: 23px; }
+      .vessel { width: min(91%, 145px); height: 168px; margin-bottom: 12px; }
+      .target::after { bottom: 31px; }
+      .controls { padding: 13px 12px 12px; }
+      .report { position: static; }
+    }
+    @media (max-width: 375px) {
+      .scene-deck span:last-child { display: none; }
+      .glass-grid { gap: 4px; }
+      .vessel { width: 94%; height: 155px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reagent:hover { transform: none; }
+      .bench::after { transform: none; }
+    }
+  

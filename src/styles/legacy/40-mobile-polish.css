@@ -1,0 +1,7 @@
+
+    @media (max-width: 710px) {
+      .offline { font-size: 0; }
+      .offline::before { margin-right: 0; }
+      .scene-deck span:last-child { display: none; }
+    }
+  

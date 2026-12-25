@@ -1,0 +1,11 @@
+
+    .intro > div:first-child { position: relative; }
+    .intro h1::after { content: none; display: none; }
+    .intro-kicker {
+      position: absolute; left: clamp(134px, 13vw, 175px); top: 15px;
+      color: #68dccc; font: 650 11px var(--mono); letter-spacing: .1em;
+    }
+    @media (max-width: 710px) {
+      .intro-kicker { position: static; display: block; margin: -3px 0 7px; }
+    }
+  

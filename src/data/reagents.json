@@ -1,0 +1,126 @@
+[
+  {
+    "id": "water",
+    "name": "水",
+    "formula": "H₂O",
+    "kind": "solution",
+    "color": "#bfe5f3",
+    "parts": {}
+  },
+  {
+    "id": "hcl",
+    "name": "稀盐酸",
+    "formula": "HCl",
+    "kind": "solution",
+    "color": "#bfe5f3",
+    "parts": {
+      "h": 1,
+      "cl": 1
+    }
+  },
+  {
+    "id": "naoh",
+    "name": "氢氧化钠",
+    "formula": "NaOH",
+    "kind": "solution",
+    "color": "#bce5dd",
+    "parts": {
+      "na": 1,
+      "oh": 1
+    }
+  },
+  {
+    "id": "phenol",
+    "name": "酚酞",
+    "formula": "C₂₀H₁₂O₄",
+    "kind": "indicator",
+    "color": "#e6b9cd",
+    "parts": {}
+  },
+  {
+    "id": "calcium",
+    "name": "氯化钙",
+    "formula": "CaCl₂",
+    "kind": "solution",
+    "color": "#bfe5f3",
+    "parts": {
+      "ca": 1,
+      "cl": 2
+    }
+  },
+  {
+    "id": "carbonate",
+    "name": "碳酸钠",
+    "formula": "Na₂CO₃",
+    "kind": "solution",
+    "color": "#bfe5f3",
+    "parts": {
+      "na": 2,
+      "co3": 1
+    }
+  },
+  {
+    "id": "chalk",
+    "name": "碳酸钙",
+    "formula": "CaCO₃",
+    "kind": "solid",
+    "color": "#e6e9e0",
+    "parts": {
+      "caco3": 1
+    }
+  },
+  {
+    "id": "bicarbonate",
+    "name": "碳酸氢钠",
+    "formula": "NaHCO₃",
+    "kind": "solution",
+    "color": "#bfe5f3",
+    "parts": {
+      "na": 1,
+      "hco3": 1
+    }
+  },
+  {
+    "id": "cupric",
+    "name": "硫酸铜",
+    "formula": "CuSO₄",
+    "kind": "solution",
+    "color": "#5fb9e5",
+    "parts": {
+      "cu": 1,
+      "so4": 1
+    }
+  },
+  {
+    "id": "ferric",
+    "name": "氯化铁",
+    "formula": "FeCl₃",
+    "kind": "solution",
+    "color": "#e6b76b",
+    "parts": {
+      "fe3": 1,
+      "cl": 3
+    }
+  },
+  {
+    "id": "iron",
+    "name": "铁",
+    "formula": "Fe",
+    "kind": "solid",
+    "color": "#9aa5ab",
+    "parts": {
+      "iron": 1
+    }
+  },
+  {
+    "id": "salt",
+    "name": "氯化钠",
+    "formula": "NaCl",
+    "kind": "solution",
+    "color": "#bfe5f3",
+    "parts": {
+      "na": 1,
+      "cl": 1
+    }
+  }
+]
